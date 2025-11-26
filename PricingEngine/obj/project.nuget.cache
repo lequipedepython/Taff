@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "AGs8dcGbKLQ=",
+  "dgSpecHash": "EU823ogMyFU=",
   "success": true,
-  "projectFilePath": "C:\\Greek-Calculator-main\\PricingEngine\\PricingEngine.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\ayate\\Downloads\\Greek-calculator-with-UI\\PricingEngine\\PricingEngine.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ayate\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.11\\microsoft.netcore.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\ayate\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.11\\microsoft.windowsdesktop.app.ref.9.0.11.nupkg.sha512",
+    "C:\\Users\\ayate\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.11\\microsoft.aspnetcore.app.ref.9.0.11.nupkg.sha512"
+  ],
   "logs": []
 }
